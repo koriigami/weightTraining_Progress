@@ -57,3 +57,6 @@ Say "remove <email> from the invites". It goes through `POST /api/invites` with 
 | 2 Oct 2026 | 1 | Invite list, a later form submission |
 | 2 Oct 2026 | 1 | Invite list, another late form submission |
 | 2 Oct 2026 | 1 | Invite list, asked on WhatsApp |
+| 2 Oct 2026 | 5 | Invite list. Already in `ALLOWED_EMAILS`, added again so they have an invite day (one had a cut-off address there) |
+| 5 Oct 2026 | 3 | Invite list, form submissions from 4 Oct |
+| 23 Dec 2026 | 1 | Invite list, form submission |
